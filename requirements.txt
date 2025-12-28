@@ -1,6 +1,10 @@
+--index-url https://download.pytorch.org/whl/cpu
+torch==2.2.2+cpu
+
 python-telegram-bot>=21.0
 pandas
 numpy
-sentence-transformers
 scikit-learn
+sentence-transformers
 groq
+python-dotenv
